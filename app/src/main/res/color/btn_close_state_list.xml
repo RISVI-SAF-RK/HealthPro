@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Dark Red when pressed -->
+    <item android:color="#B3261E" android:state_pressed="true" />
+
+    <!-- Light Purple default state -->
+    <item android:color="#DBCDF0" />
+</selector>

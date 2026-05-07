@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Green when clicked -->
+    <item android:color="#00A300" android:state_pressed="true" />
+    <!-- Slate Purple default state -->
+    <item android:color="#63539D" />
+</selector>

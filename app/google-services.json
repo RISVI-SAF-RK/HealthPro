@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "233978180145",
+    "firebase_url": "https://healthproapplication-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "healthproapplication",
+    "storage_bucket": "healthproapplication.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:233978180145:android:a8e90ae254872e0f851b10",
+        "android_client_info": {
+          "package_name": "HealthPro.com"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "233978180145-lo5051kap33lha5j0pi56fag8at90jah.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "HealthPro.com",
+            "certificate_hash": "ae66aa1bfb6a6104eb4439de387cfc4333faf190"
+          }
+        },
+        {
+          "client_id": "233978180145-hv5kf38nc136ns4j4q966ati4l5fqr4a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxcH2WVH0qXLjLwWEYIm9xRsgU56kdjFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "233978180145-hv5kf38nc136ns4j4q966ati4l5fqr4a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

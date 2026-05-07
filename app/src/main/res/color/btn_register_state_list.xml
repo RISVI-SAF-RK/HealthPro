@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Bright Green when clicked -->
+    <item android:color="#00A300" android:state_pressed="true" />
+
+    <!-- Dark Grey/Black default state -->
+    <item android:color="#2D2D2D" />
+</selector>
